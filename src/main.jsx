@@ -189,7 +189,7 @@ function App() {
     <div className="app">
       <header className="nav">
         <a href="#home" className="brand" onClick={closeMenu}>
-          <span className="brand-mark">K</span><span>Kartik<span className="accent">.</span></span>
+          <span className="brand-mark">K</span><span>KARTIK_SINGH<span className="accent">.</span></span>
         </a>
         <nav className={`nav-links ${menu ? "open" : ""}`}>
           {[["about","About"],["skills","Skills"],["projects","Projects"],["experience","Experience"],["contact","Contact"]].map(([id,label]) => <a key={id} href={`#${id}`} onClick={closeMenu}>{label}</a>)}
